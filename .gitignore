@@ -1,0 +1,20 @@
+# Buildozer artifacts
+.bin/
+.buildozer/
+*.pyc
+__pycache__/
+# OS files
+.DS_Store
+Thumbs.db
+# Build files
+bin/
+*.apk
+*.aab
+# Downloaded videos/media (if any)
+downloads/
+videos/
+*.mp4
+*.mp3
+# Temporary files
+*.tmp
+*.temp
